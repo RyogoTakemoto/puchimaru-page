@@ -4,12 +4,12 @@
 <title>チャットへ移動</title>
 <style>body{font-family:sans-serif;margin:2rem;line-height:1.8}a{display:block;margin:1rem 0;padding:1rem;border:1px solid #999;border-radius:12px;text-align:center;text-decoration:none}</style>
 </head><body>
-<p>チャットを開いています。開かない場合は下のボタンを順に試してください。</p>
+<p>下のボタンを順に試してください。</p>
 <div id="links"></div>
 <script>
 const id=new URLSearchParams(location.search).get('chat')||'';
 const candidates=['hatch://chat/'+id,'hatch://chats/'+id,'hatch://side-chat/'+id,'hatch://thread/'+id];
 const box=document.getElementById('links');
 candidates.forEach((url,i)=>{const a=document.createElement('a');a.href=url;a.textContent='開く（候補'+(i+1)+'）';box.appendChild(a);});
-if(id)location.href=candidates[0];
+
 </script></body></html>
